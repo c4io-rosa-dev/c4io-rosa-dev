@@ -10,8 +10,6 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na **FATEC Ipiranga**, c
 
 Gosto de pegar um problema real e levar até o fim: dados, API, interface e deploy. Quase tudo aqui começou como algo que eu queria entender construindo.
 
-**Agora:** construindo o [Rota Falada SP](https://github.com/c4io-rosa-dev/rota-falada-sp), um guia de rotas a pé acessíveis em São Paulo.
-
 <br>
 
 ### Ferramentas
