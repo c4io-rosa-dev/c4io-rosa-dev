@@ -6,7 +6,9 @@
 
 <p align="right"><sub><b>Português</b> &nbsp;·&nbsp; <a href="README.en.md">English</a></sub></p>
 
-Estudante de **Análise e Desenvolvimento de Sistemas** na **FATEC Ipiranga**, com foco em **aplicações com LLM**, **sistemas multiagente** e desenvolvimento **full-stack**.
+Estudante de **Análise e Desenvolvimento de Sistemas** na **FATEC Ipiranga**. 
+
+Atualmente meu foco está centrado em **aplicações com LLM**, **sistemas multiagente** e desenvolvimento **full-stack**.
 
 Gosto de pegar um problema real e levar até o fim: dados, API, interface e deploy. Quase tudo aqui começou como algo que eu queria entender construindo.
 
